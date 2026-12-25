@@ -1,0 +1,14 @@
+{
+  "name": "bing-wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "每日抓取必应首页壁纸，归档图片并自动生成 Markdown 版 README.md（GitHub Actions 驱动）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node src/index.js",
+    "test": "node --test"
+  }
+}

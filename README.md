@@ -1,0 +1,39 @@
+# 必应每日壁纸
+
+> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-25 21:01（北京时间）｜已收录 8 张
+
+## 最新壁纸 · 2026-12-24
+
+![2026-12-24 节日快乐！](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg)
+
+**标题**：节日快乐！  
+**版权**：冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)  
+**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn)
+
+## 最近 8 天
+
+| 日期 | 预览 | 标题 | 版权 |
+| --- | --- | --- | --- |
+| 2026-12-24 | <img src="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&w=1920" width="1920" alt="节日快乐！" loading="lazy"> | 节日快乐！ | 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) |
+| 2026-12-23 | <img src="https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&w=1920" width="1920" alt="圣诞节前夜" loading="lazy"> | 圣诞节前夜 | 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images) |
+| 2026-12-22 | <img src="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&w=1920" width="1920" alt="披上璀璨灯饰" loading="lazy"> | 披上璀璨灯饰 | 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images) |
+| 2026-12-21 | <img src="https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&w=1920" width="1920" alt="最长之夜的金色光芒" loading="lazy"> | 最长之夜的金色光芒 | 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images) |
+| 2026-12-20 | <img src="https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&w=1920" width="1920" alt="班夫的美景" loading="lazy"> | 班夫的美景 | 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images) |
+| 2026-12-19 | <img src="https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&w=1920" width="1920" alt="温暖极夜" loading="lazy"> | 温暖极夜 | 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock) |
+| 2026-12-18 | <img src="https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&w=1920" width="1920" alt="黑白相映的冬天" loading="lazy"> | 黑白相映的冬天 | 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden) |
+| 2026-12-17 | <img src="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&w=1920" width="1920" alt="灵感闪耀的光芒" loading="lazy"> | 灵感闪耀的光芒 | 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images) |
+
+## 历史归档
+
+- [2026 年 12 月](archive/2026-12.md) · 8 张
+
+<details>
+<summary>关于本项目 / 如何自动更新</summary>
+
+- 数据来源：必应首页壁纸接口 `HPImageArchive.aspx`，每天由 GitHub Actions 定时抓取。
+- 图片不落盘：全部直接引用必应官方图床（表格预览用 `w=1920` 缩略图，最新壁纸用 1080P 原图），仓库只保留本文件、`archive/` 月归档与 `data/wallpapers.json` 索引（记录日期、标题、版权与图片链接）。
+- 本文件与 `archive/` 下的归档均由脚本生成，请勿手改。
+- 想在自己的仓库里跑：Fork / 推送本仓库 → Settings → Actions → General → Workflow permissions 勾选 **Read and write permissions** → 在 Actions 页手动运行一次 `Update Bing Wallpaper` 即可。
+- 本地运行：`npm run dev`（需要 Node.js 20+，无第三方依赖）；试跑加 `DRY_RUN=1`，可调 `BING_MKT` / `BING_COUNT` / `RECENT_COUNT`。
+
+</details>
