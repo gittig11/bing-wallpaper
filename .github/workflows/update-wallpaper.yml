@@ -37,7 +37,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Show current time
         run: TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S %Z'
