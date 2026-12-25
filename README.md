@@ -1,19 +1,20 @@
 # 必应每日壁纸
 
-> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-25 21:02（北京时间）｜已收录 8 张
+> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-26 00:34（北京时间）｜已收录 9 张
 
-## 最新壁纸 · 2026-12-24
+## 最新壁纸 · 2026-12-25
 
-![2026-12-24 节日快乐！](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg)
+![2026-12-25 去户外透透气](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg)
 
-**标题**：节日快乐！  
-**版权**：冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)  
-**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn)
+**标题**：去户外透透气  
+**版权**：峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)  
+**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E8%8B%B1%E6%A0%BC%E5%85%B0%E5%B3%B0%E5%8C%BA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn)
 
-## 最近 8 天
+## 最近 9 天
 
 | 日期 | 预览 | 标题 | 版权 |
 | --- | --- | --- | --- |
+| 2026-12-25 | <img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&w=1920" width="1920" alt="去户外透透气" loading="lazy"> | 去户外透透气 | 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images) |
 | 2026-12-24 | <img src="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&w=1920" width="1920" alt="节日快乐！" loading="lazy"> | 节日快乐！ | 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) |
 | 2026-12-23 | <img src="https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&w=1920" width="1920" alt="圣诞节前夜" loading="lazy"> | 圣诞节前夜 | 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images) |
 | 2026-12-22 | <img src="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&w=1920" width="1920" alt="披上璀璨灯饰" loading="lazy"> | 披上璀璨灯饰 | 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images) |
@@ -25,7 +26,7 @@
 
 ## 历史归档
 
-- [2026 年 12 月](archive/2026-12.md) · 8 张
+- [2026 年 12 月](archive/2026-12.md) · 9 张
 
 ## 关于本项目
 
