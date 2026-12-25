@@ -32,14 +32,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-        with:
+        uses: actions/checkout@v5
+        with: # 传给该 Action 的参数，告诉 Action：克隆时要把全部提交历史都拉下来
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
 
       - name: Show current time
         run: TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S %Z'
