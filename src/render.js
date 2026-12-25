@@ -146,16 +146,14 @@ function renderEmptyReadme() {
 
 function renderFooter() {
   return [
-    '<details>',
-    '<summary>关于本项目 / 如何自动更新</summary>',
+    '## 关于本项目',
     '',
     '- 数据来源：必应首页壁纸接口 `HPImageArchive.aspx`，每天由 GitHub Actions 定时抓取。',
     '- 图片不落盘：全部直接引用必应官方图床（表格预览用 `w=1920` 缩略图，最新壁纸用 1080P 原图），仓库只保留本文件、`archive/` 月归档与 `data/wallpapers.json` 索引（记录日期、标题、版权与图片链接）。',
     '- 本文件与 `archive/` 下的归档均由脚本生成，请勿手改。',
     '- 想在自己的仓库里跑：Fork / 推送本仓库 → Settings → Actions → General → Workflow permissions 勾选 **Read and write permissions** → 在 Actions 页手动运行一次 `Update Bing Wallpaper` 即可。',
-    '- 本地运行：`npm run dev`（需要 Node.js 20+，无第三方依赖）；试跑加 `DRY_RUN=1`，可调 `BING_MKT` / `BING_COUNT` / `RECENT_COUNT`。',
+    '- 本地运行：`npm run dev`（需要 Node.js 22+，无第三方依赖）；试跑加 `DRY_RUN=1`，可调 `BING_MKT` / `BING_COUNT` / `RECENT_COUNT`。',
     '',
-    '</details>',
   ];
 }
 
