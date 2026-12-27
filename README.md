@@ -1,19 +1,20 @@
 # 必应每日壁纸
 
-> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-27 04:05（北京时间）｜已收录 10 张
+> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-28 04:36（北京时间）｜已收录 11 张
 
-## 最新壁纸 · 2026-12-26
+## 最新壁纸 · 2026-12-27
 
-![2026-12-26 冰山诞生的地方](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg)
+![2026-12-27 砂岩上的雕刻](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg)
 
-**标题**：冰山诞生的地方  
-**版权**：北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)  
-**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E4%BC%8A%E5%8D%A2%E5%88%A9%E8%90%A8%E7%89%B9&form=hpcapt&mkt=zh-cn)
+**标题**：砂岩上的雕刻  
+**版权**：萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)  
+**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E4%B8%AD%E5%A4%AE%E9%82%A6%E7%93%9C%E5%BB%96%E5%B0%94%E5%A0%A1&form=hpcapt&mkt=zh-cn)
 
-## 最近 10 天
+## 最近 11 天
 
 | 日期 | 预览 | 标题 | 版权 |
 | --- | --- | --- | --- |
+| 2026-12-27 | <img src="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&w=1920" width="1920" alt="砂岩上的雕刻" loading="lazy"> | 砂岩上的雕刻 | 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) |
 | 2026-12-26 | <img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&w=1920" width="1920" alt="冰山诞生的地方" loading="lazy"> | 冰山诞生的地方 | 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images) |
 | 2026-12-25 | <img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&w=1920" width="1920" alt="去户外透透气" loading="lazy"> | 去户外透透气 | 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images) |
 | 2026-12-24 | <img src="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&w=1920" width="1920" alt="节日快乐！" loading="lazy"> | 节日快乐！ | 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) |
@@ -27,7 +28,7 @@
 
 ## 历史归档
 
-- [2026 年 12 月](archive/2026-12.md) · 10 张
+- [2026 年 12 月](archive/2026-12.md) · 11 张
 
 ## 关于本项目
 
