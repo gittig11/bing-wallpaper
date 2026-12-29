@@ -1,19 +1,20 @@
 # 必应每日壁纸
 
-> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-29 08:36（北京时间）｜已收录 12 张
+> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-30 06:11（北京时间）｜已收录 13 张
 
-## 最新壁纸 · 2026-12-28
+## 最新壁纸 · 2026-12-29
 
-![2026-12-28 初尝巧克力山](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg)
+![2026-12-29 云端堡垒](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg)
 
-**标题**：初尝巧克力山  
-**版权**：巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)  
-**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%96%84%E8%8D%B7%E5%B2%9B%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B1%B1&form=hpcapt&mkt=zh-cn)
+**标题**：云端堡垒  
+**版权**：卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)  
+**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%98%BF%E5%B8%83%E9%B2%81%E4%BD%90%E5%A4%A7%E5%8C%BA&form=hpcapt&mkt=zh-cn)
 
-## 最近 12 天
+## 最近 13 天
 
 | 日期 | 预览 | 标题 | 版权 |
 | --- | --- | --- | --- |
+| 2026-12-29 | <img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&w=1920" width="1920" alt="云端堡垒" loading="lazy"> | 云端堡垒 | 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) |
 | 2026-12-28 | <img src="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&w=1920" width="1920" alt="初尝巧克力山" loading="lazy"> | 初尝巧克力山 | 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) |
 | 2026-12-27 | <img src="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&w=1920" width="1920" alt="砂岩上的雕刻" loading="lazy"> | 砂岩上的雕刻 | 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) |
 | 2026-12-26 | <img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&w=1920" width="1920" alt="冰山诞生的地方" loading="lazy"> | 冰山诞生的地方 | 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images) |
@@ -29,7 +30,7 @@
 
 ## 历史归档
 
-- [2026 年 12 月](archive/2026-12.md) · 12 张
+- [2026 年 12 月](archive/2026-12.md) · 13 张
 
 ## 关于本项目
 
