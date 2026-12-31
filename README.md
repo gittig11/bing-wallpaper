@@ -1,19 +1,20 @@
 # 必应每日壁纸
 
-> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-30 06:11（北京时间）｜已收录 13 张
+> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2026-12-31 08:04（北京时间）｜已收录 14 张
 
-## 最新壁纸 · 2026-12-29
+## 最新壁纸 · 2026-12-30
 
-![2026-12-29 云端堡垒](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg)
+![2026-12-30 再见，2026！](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg)
 
-**标题**：云端堡垒  
-**版权**：卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)  
-**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%98%BF%E5%B8%83%E9%B2%81%E4%BD%90%E5%A4%A7%E5%8C%BA&form=hpcapt&mkt=zh-cn)
+**标题**：再见，2026！  
+**版权**：跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)  
+**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C&form=hpcapt&mkt=zh-cn)
 
-## 最近 13 天
+## 最近 14 天
 
 | 日期 | 预览 | 标题 | 版权 |
 | --- | --- | --- | --- |
+| 2026-12-30 | <img src="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&w=1920" width="1920" alt="再见，2026！" loading="lazy"> | 再见，2026！ | 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images) |
 | 2026-12-29 | <img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&w=1920" width="1920" alt="云端堡垒" loading="lazy"> | 云端堡垒 | 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) |
 | 2026-12-28 | <img src="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&w=1920" width="1920" alt="初尝巧克力山" loading="lazy"> | 初尝巧克力山 | 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) |
 | 2026-12-27 | <img src="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&w=1920" width="1920" alt="砂岩上的雕刻" loading="lazy"> | 砂岩上的雕刻 | 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) |
@@ -30,7 +31,7 @@
 
 ## 历史归档
 
-- [2026 年 12 月](archive/2026-12.md) · 13 张
+- [2026 年 12 月](archive/2026-12.md) · 14 张
 
 ## 关于本项目
 
