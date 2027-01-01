@@ -1,19 +1,20 @@
 # 必应每日壁纸
 
-> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2027-01-01 05:50（北京时间）｜已收录 15 张
+> 每天自动抓取 [必应](https://www.bing.com) 首页壁纸并按日期归档。最后更新：2027-01-02 06:11（北京时间）｜已收录 16 张
 
-## 最新壁纸 · 2026-12-31
+## 最新壁纸 · 2027-01-01
 
-![2026-12-31 新年小憩](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg)
+![2027-01-01 群峰挺立，湖光映照](https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg)
 
-**标题**：新年小憩  
-**版权**：在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)  
-**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E5%85%83%E6%97%A6&form=hpcapt&mkt=zh-cn)
+**标题**：群峰挺立，湖光映照  
+**版权**：倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)  
+**下载**：[1080P 原图](https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg) · [4K UHD](https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg) · [了解这张图](https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%8B%83%E6%9C%97%E5%B3%B0%E5%B1%B1%E7%BE%A4&form=hpcapt&mkt=zh-cn)
 
-## 最近 15 天
+## 最近 16 天
 
 | 日期 | 预览 | 标题 | 版权 |
 | --- | --- | --- | --- |
+| 2027-01-01 | <img src="https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&w=1920" width="1920" alt="群峰挺立，湖光映照" loading="lazy"> | 群峰挺立，湖光映照 | 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images) |
 | 2026-12-31 | <img src="https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&w=1920" width="1920" alt="新年小憩" loading="lazy"> | 新年小憩 | 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus) |
 | 2026-12-30 | <img src="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&w=1920" width="1920" alt="再见，2026！" loading="lazy"> | 再见，2026！ | 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images) |
 | 2026-12-29 | <img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&w=1920" width="1920" alt="云端堡垒" loading="lazy"> | 云端堡垒 | 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) |
@@ -32,6 +33,7 @@
 
 ## 历史归档
 
+- [2027 年 1 月](archive/2027-01.md) · 1 张
 - [2026 年 12 月](archive/2026-12.md) · 15 张
 
 ## 关于本项目
